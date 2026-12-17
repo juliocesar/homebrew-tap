@@ -1,28 +1,28 @@
 class Codefind < Formula
   desc "Fast local code and docs search CLI in Rust, built on tree-sitter and bundled SQLite FTS5"
   homepage "https://github.com/juliocesar/codefind"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/juliocesar/codefind/releases/download/v#{version}/codefind_darwin_arm64.tar.gz"
-      sha256 "ff18260b4dee7b9f8dd276b7c785389a2599541d40636c907e0fa7ed3665aa5e"
+      sha256 "d877a6712c195751c9a8bfe4d5bd1b98f88b7d126ffae403b3c89f9597f4cebc"
     end
     on_intel do
       url "https://github.com/juliocesar/codefind/releases/download/v#{version}/codefind_darwin_amd64.tar.gz"
-      sha256 "1b9d6cce41a5cb4c8b10045e824813c016adf3d914a0dfdbd89577e0fe19a941"
+      sha256 "d172dcc8366fd6390391ce59add30fca67aba0242daf1b6b43d00ea9e0ba1a13"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/juliocesar/codefind/releases/download/v#{version}/codefind_linux_arm64.tar.gz"
-      sha256 "48b4eb0b0958ac62dc33873b82ee7c6168291776e62d4b3e317368de483a82b7"
+      sha256 "9767e5e88f17369271e9dc54b8f502088355c3657d19c6999375cf2264ce181d"
     end
     on_intel do
       url "https://github.com/juliocesar/codefind/releases/download/v#{version}/codefind_linux_amd64.tar.gz"
-      sha256 "4cf9efe11da277d05b6e9c533dcc97483549bae29cd43a6e0b0aeb2699ca06c4"
+      sha256 "0d64ea3ef19f589f0ff0f2e159407c5fd1cd81341d0c804f409a244e478c330e"
     end
   end
 
